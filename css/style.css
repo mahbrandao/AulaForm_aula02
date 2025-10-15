@@ -3,3 +3,148 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body{
+    background-color: #2E0249;
+    display: flex;
+    justify-content: center;
+}
+
+.part1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100dvh;
+    width: 400px;
+}
+
+.part1 h1{
+    color: white;
+    width: 400px;
+    font-size: 3rem;
+    margin-bottom: 80px;
+}
+
+.part1 h1 span{
+    color: #A91079;
+}
+
+.emails{
+    margin-bottom: 100px;
+}
+
+.emails p{
+    display: flex;
+    align-items: center;
+    color: white;
+    gap:15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.emails p:nth-child(2){
+    border: 2px solid #A91079;
+    background-color: #42064F;
+    
+}
+
+.social{
+    display: flex;
+    gap:20px;
+}
+
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+}
+
+.item:nth-child(2){
+    background-color: #A91079;
+
+}
+
+.part2{
+    display: flex;
+    align-items: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 400px;
+    height: 500px;
+    margin-left: 70px;
+    background-color: #EEEEEE;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+input{
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #B5A8BD;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color:#B5A8BD;
+}
+
+.b1{
+    border-bottom: 2px solid #42064F;
+}
+
+.b1::placeholder{
+    color:#42064F;
+    font-weight: 800;
+}
+
+.btn{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn button{
+    padding: 10px;
+    border: 2px solid #B5A8BD;
+    border-radius: 8px;
+    color: #B5A8BD;
+}
+
+.bt{
+    background-color: #A91079;
+    color: white !important;
+    font-weight: 700;
+}
+
+.enviar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    border: none;
+    background-color: #A91079;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 600;
+    width: 200px
+}
